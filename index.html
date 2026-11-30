@@ -90,6 +90,16 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .tl-yr{font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:.35rem}
 .tl-item h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--navy);margin-bottom:.4rem}
 .tl-item p{font-size:.83rem;color:var(--muted);line-height:1.72;font-weight:300}
+/* RELATO */
+#relato{background:var(--cream);padding:6rem 4.5%;border-top:1px solid var(--border)}
+.relato-inner{max-width:44rem;margin:0 auto}
+.relato-label{font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:2rem}
+#relato p{font-size:.98rem;color:#4a586b;line-height:1.95;font-weight:300;margin-bottom:1.25rem}
+#relato p strong{color:var(--navy);font-weight:500}
+#relato .relato-cita{font-family:'Cormorant Garamond',serif;font-size:clamp(1.35rem,2.3vw,1.85rem);font-style:italic;color:var(--navy);line-height:1.5;border-left:2px solid var(--gold);padding-left:1.8rem;margin:2.6rem 0}
+.relato-firma{margin-top:2.8rem;padding-top:1.8rem;border-top:1px solid var(--border)}
+.relato-firma-nombre{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.relato-firma-lema{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:var(--gold);margin-top:.3rem}
 /* SOBRE MI */
 #sobre-mi{background:var(--white);padding:7rem 4.5%;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;border-top:1px solid var(--border)}
 .sobre-gold-line{width:40px;height:1px;background:var(--gold);margin-bottom:1.8rem}
@@ -221,15 +231,38 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
   <div class="hist-rotated">Legado familiar · Cuatro generaciones</div>
   <div class="hist-left reveal">
     <div class="hist-gold-line"></div>
-    <h2>Excelencia médica.<br><em>Confianza que se siente.</em></h2>
-    <p>Más de un siglo dedicados a la salud de la mujer en Málaga. Cuatro generaciones de ginecólogos Narbona, de padres a hijos.</p>
-    <p>Un legado que nació en la Beneficencia Provincial de Málaga a comienzos del siglo XX y que hoy llega a la vanguardia de la Medicina Materno Fetal.</p>
+    <h2>Nuestra historia.<br><em>Cuatro generaciones dedicadas a la salud de la mujer.</em></h2>
+    <p>Una historia familiar ligada a la Obstetricia y Ginecología de Málaga desde hace más de un siglo.</p>
+    <p>La historia de nuestra consulta es también la historia de una familia de médicos que, generación tras generación, ha dedicado su vida al cuidado de la salud de la mujer.</p>
+    <a href="#relato" class="hero-link">Leer la historia completa →</a>
   </div>
   <div class="hist-right reveal" style="transition-delay:.2s">
-    <div class="tl-item"><div class="tl-yr">Primera generación · 1883–1933</div><h3>Dr. Diego Narbona Gálvez</h3><p>Ginecólogo de la Beneficencia Provincial de Málaga. Pionero y fundador de la tradición médica familiar. Discípulo del ilustre Dr. Gálvez Ginachero.</p></div>
-    <div class="tl-item"><div class="tl-yr">Segunda generación · 1915–1983</div><h3>Dr. Diego Narbona Márquez</h3><p>Médico de Tocoginecología del Hospital Civil Provincial de Málaga, uno de los centros con mayor actividad obstétrica de la ciudad en su época.</p></div>
+    <div class="tl-item"><div class="tl-yr">Primera generación · 1883–1933</div><h3>Dr. Diego Narbona Gálvez</h3><p>Ginecólogo de la Beneficencia Provincial de Málaga. En los años veinte ejercía ya en la calle Císter, en pleno centro histórico. Fundador de la tradición médica familiar.</p></div>
+    <div class="tl-item"><div class="tl-yr">Segunda generación · 1915–1983</div><h3>Dr. Diego Narbona Márquez</h3><p>Médico de Tocoginecología del Hospital Civil de Málaga, vinculado a la escuela del Dr. José Gálvez Ginachero y a la fundación del Hospital Parque San Antonio en 1962.</p></div>
     <div class="tl-item"><div class="tl-yr">Tercera generación</div><h3>Dres. Diego y José Luis Narbona López</h3><p>Diego Narbona López (1939–2013) y su hermano José Luis, compañeros de profesión. Mantuvieron la consulta como referencia ginecológica en Málaga durante décadas.</p></div>
     <div class="tl-item"><div class="tl-yr">Cuarta generación · Nacido en 1973</div><h3>Dr. Isidoro Narbona Arias</h3><p>Incorpora la subespecialidad en Medicina Materno Fetal. El legado familiar a la vanguardia de la medicina moderna.</p></div>
+  </div>
+</section>
+
+<section id="relato">
+  <div class="relato-inner reveal">
+    <div class="relato-label">Más de cien años · De padres a hijos</div>
+    <p>Sus orígenes se remontan a las primeras décadas del siglo XX, cuando el doctor <strong>Diego Narbona Gálvez</strong> ejercía la medicina en Málaga. Las guías profesionales de la época sitúan su actividad en la calle Císter, en pleno centro histórico de la ciudad, ya en los años veinte.</p>
+    <p>En aquellos tiempos, la Obstetricia y Ginecología comenzaba una profunda transformación. La atención al embarazo y al parto, tradicionalmente desarrollada en el ámbito domiciliario, avanzaba progresivamente hacia una asistencia médica especializada y hospitalaria.</p>
+    <p>Su hijo, el doctor <strong>Diego Narbona Márquez</strong>, continuó esta vocación y desarrolló una destacada trayectoria profesional en la Obstetricia y Ginecología malagueñas.</p>
+    <p>Vinculado al Hospital Civil de Málaga y a la escuela del doctor José Gálvez Ginachero, formó parte de una generación de especialistas que contribuyó a la consolidación de la asistencia obstétrica hospitalaria. Participó en la actividad de la Maternidad del Hospital Civil y estuvo vinculado a la fundación del Hospital Parque San Antonio en 1962.</p>
+    <p>Su trayectoria refleja una época en la que la medicina experimentaba grandes avances, pero en la que la cercanía con las pacientes, la confianza y el compromiso personal seguían siendo pilares fundamentales de la práctica médica.</p>
+    <p>La tercera generación estuvo representada por el doctor <strong>Diego Narbona López</strong>, que continuó la tradición familiar y mantuvo viva una forma de entender la medicina basada en la dedicación, el trato humano y la continuidad asistencial.</p>
+    <p>Durante décadas, la consulta familiar se convirtió en un espacio de confianza para muchas mujeres y familias malagueñas, acompañándolas en momentos tan importantes como el embarazo, el nacimiento de sus hijos y las distintas etapas de su vida.</p>
+    <p>Hoy, esta historia continúa con el doctor <strong>Isidoro Narbona Arias</strong>, cuarta generación de la familia dedicada a la Obstetricia y Ginecología.</p>
+    <p>Su trayectoria incorpora los avances de la medicina contemporánea, con especial dedicación al diagnóstico prenatal, la ecografía avanzada y la Medicina Fetal, manteniendo el compromiso asistencial transmitido por las generaciones anteriores.</p>
+    <p>A lo largo de más de cien años, la especialidad ha cambiado extraordinariamente. La incorporación de nuevas tecnologías, el desarrollo de la ecografía, la genética y la medicina fetal han transformado nuestra capacidad para prevenir, diagnosticar y tratar.</p>
+    <p class="relato-cita">Sin embargo, hay algo que permanece: la convicción de que detrás de cada consulta, de cada embarazo y de cada decisión médica hay una mujer, una familia y una historia que merecen ser escuchadas y acompañadas.</p>
+    <p>Esa es la herencia que hemos recibido y el compromiso que queremos seguir manteniendo.</p>
+    <div class="relato-firma">
+      <div class="relato-firma-nombre">Dres. Narbona</div>
+      <div class="relato-firma-lema">Cuatro generaciones de medicina. Una misma vocación: cuidar de ti.</div>
+    </div>
   </div>
 </section>
 
